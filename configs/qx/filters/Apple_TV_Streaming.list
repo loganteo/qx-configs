@@ -1,0 +1,4 @@
+# Apple TV Streaming
+DOMAIN,hls.itunes.apple.com,Apple TV
+DOMAIN,hls-amt.itunes.apple.com,Apple TV
+DOMAIN,hls-svod.itunes.apple.com,Apple TV
