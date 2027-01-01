@@ -5,5 +5,7 @@ DOMAIN,audio.itunes.apple.com,Apple Music
 DOMAIN,audio-ssl.itunes.apple.com,Apple Music
 DOMAIN,streamingaudio.itunes.apple.com,Apple Music
 DOMAIN,mvod.itunes.apple.com,Apple Music
-DOMAIN,itsliveradio.apple.com,Apple Music
-DOMAIN,aodp-ssl.apple.com,Apple Music
+DOMAIN,play.itunes.apple.com,Apple Music
+DOMAIN,play-edge.itunes.apple.com,Apple Music
+DOMAIN,radio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,aodp-ssl.apple.com,Apple Music
