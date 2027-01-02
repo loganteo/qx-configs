@@ -1,3 +1,5 @@
 # iCloud Download
 DOMAIN-SUFFIX,icloud-content.com,iCloud
 DOMAIN-SUFFIX,icloud-content.com.cn,iCloud
+HOST-WILDCARD, p*-content.icloud.com, iCloud
+HOST-WILDCARD, p*-content.icloud.com.cn, iCloud
